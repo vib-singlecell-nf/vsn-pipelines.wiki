@@ -1,0 +1,14 @@
+# Next Tools
+Some notes describing interesting tools that raised our attention and could be implemented in the future. It can also be seen as a way to keep track of interesting stuff discussed in any platform (Gitter, Slack, ...). It's also a way to keep the GitHub issues clean. 
+
+# Cell Type Annotation
+
+Benchmarking paper:
+- Url: https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1795-z
+- Code: https://github.com/tabdelaal/scRNAseq_Benchmark
+
+## Tools
+- [ ] SVM<sub>rejection</sub>
+  - Code: https://github.com/tabdelaal/scRNAseq_Benchmark/blob/master/Scripts/run_SVM_rejection.py
+- [ ] Garnett
+  - Docs: https://cole-trapnell-lab.github.io/garnett/docs/
