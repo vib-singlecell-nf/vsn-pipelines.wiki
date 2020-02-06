@@ -3,12 +3,16 @@ Some notes describing interesting tools that raised our attention and could be i
 
 # Cell Type Annotation
 
-Benchmarking paper:
-- Url: https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1795-z
-- Code: https://github.com/tabdelaal/scRNAseq_Benchmark
+## Papers
+1) A comparison of automatic cell identification methods for single-cell RNA sequencing data
+   - Url: https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1795-z
+   - Code: https://github.com/tabdelaal/scRNAseq_Benchmark
 
 ## Tools
 - [ ] SVM<sub>rejection</sub>
   - Code: https://github.com/tabdelaal/scRNAseq_Benchmark/blob/master/Scripts/run_SVM_rejection.py
+  - Paper Ref.: 1.
+  - Notes: 
+    - Ranked as the best performer in the paper
 - [ ] Garnett
   - Docs: https://cole-trapnell-lab.github.io/garnett/docs/
