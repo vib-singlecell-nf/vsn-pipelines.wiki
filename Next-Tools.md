@@ -16,3 +16,30 @@ Some notes describing interesting tools that raised our attention and could be i
     - Ranked as the best performer in the paper
 - [ ] Garnett
   - Docs: https://cole-trapnell-lab.github.io/garnett/docs/
+
+# Batch Effect Correction
+
+## Tools
+- [ ] Liger
+  - GitHub: https://github.com/MacoskoLab/liger
+  - Paper: https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5
+- [ ] Seurat CCA
+- [ ] Seurat Anchors
+
+# Quality Controls
+
+## Papers
+
+## Tools
+
+- [ ] SoupX
+  - GitHub: https://github.com/constantAmateur/SoupX
+  - bioRXiv: https://www.biorxiv.org/content/10.1101/303727v2
+
+# Mapping & Counting
+
+## Tools
+
+- [ ] zUMIs
+  - GitHub: https://github.com/sdparekh/zUMIs
+  - Paper: https://doi.org/10.1093/gigascience/giy059
