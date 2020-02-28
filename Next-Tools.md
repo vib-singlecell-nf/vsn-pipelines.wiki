@@ -26,6 +26,15 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] Seurat CCA
 - [ ] Seurat Anchors
 
+# Clustering
+
+## Tools
+
+- [ ] GiniClust3
+  - bioRXiv: https://www.biorxiv.org/content/10.1101/788554v1
+  - GitHub: https://github.com/rdong08/GiniClust3
+  - Docs: https://giniclust3.readthedocs.io/en/latest/tutorials/
+
 # Quality Controls
 
 ## Papers
