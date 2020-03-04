@@ -57,6 +57,12 @@ Some notes describing interesting tools that raised our attention and could be i
   - GitHub: https://github.com/sdparekh/zUMIs
   - Paper: https://doi.org/10.1093/gigascience/giy059
 
+# Conversion
+
+## Tools
+- [ ] sceasy
+  - GitHub: https://github.com/cellgeni/sceasy
+
 # Miscellaneous
 
 ## Tools
