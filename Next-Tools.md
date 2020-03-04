@@ -9,6 +9,10 @@ Some notes describing interesting tools that raised our attention and could be i
    - Code: https://github.com/tabdelaal/scRNAseq_Benchmark
 
 ## Tools
+- [ ] OnClass
+  - Paper: https://www.biorxiv.org/content/10.1101/810234v1
+  - GitHub: https://github.com/wangshenguiuc/OnClass
+  - Docs: https://onclass.readthedocs.io/en/latest/
 - [ ] SVM<sub>rejection</sub>
   - Code: https://github.com/tabdelaal/scRNAseq_Benchmark/blob/master/Scripts/run_SVM_rejection.py
   - Paper Ref.: 1.
