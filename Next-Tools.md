@@ -52,3 +52,11 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] zUMIs
   - GitHub: https://github.com/sdparekh/zUMIs
   - Paper: https://doi.org/10.1093/gigascience/giy059
+
+# Miscellaneous
+
+## Tools
+
+- [ ] pipeComp
+  - GitHub: https://github.com/plger/pipeComp
+  - Paper: https://www.biorxiv.org/content/10.1101/2020.02.02.930578v2.full.pdf
