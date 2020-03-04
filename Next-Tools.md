@@ -23,13 +23,15 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] Liger
   - GitHub: https://github.com/MacoskoLab/liger
   - Paper: https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5
-- [ ] Seurat CCA
-- [ ] Seurat Anchors
+- [ ] Seurat CCA (v2)
+- [ ] Seurat Anchors (v3)
 
 # Clustering
 
 ## Tools
-
+- [ ] TooManyCells
+  - Paper: https://www.nature.com/articles/s41592-020-0748-5
+  - GitHub: https://github.com/GregorySchwartz/too-many-cells
 - [ ] GiniClust3
   - bioRXiv: https://www.biorxiv.org/content/10.1101/788554v1
   - GitHub: https://github.com/rdong08/GiniClust3
@@ -40,7 +42,6 @@ Some notes describing interesting tools that raised our attention and could be i
 ## Papers
 
 ## Tools
-
 - [ ] SoupX
   - GitHub: https://github.com/constantAmateur/SoupX
   - bioRXiv: https://www.biorxiv.org/content/10.1101/303727v2
@@ -48,7 +49,6 @@ Some notes describing interesting tools that raised our attention and could be i
 # Mapping & Counting
 
 ## Tools
-
 - [ ] zUMIs
   - GitHub: https://github.com/sdparekh/zUMIs
   - Paper: https://doi.org/10.1093/gigascience/giy059
@@ -56,7 +56,6 @@ Some notes describing interesting tools that raised our attention and could be i
 # Miscellaneous
 
 ## Tools
-
 - [ ] pipeComp
   - GitHub: https://github.com/plger/pipeComp
   - Paper: https://www.biorxiv.org/content/10.1101/2020.02.02.930578v2.full.pdf
