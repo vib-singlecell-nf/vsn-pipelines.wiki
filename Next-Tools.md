@@ -69,3 +69,6 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] pipeComp
   - GitHub: https://github.com/plger/pipeComp
   - Paper: https://www.biorxiv.org/content/10.1101/2020.02.02.930578v2.full.pdf
+
+## Scripts
+- [ ] https://github.com/maehrlab/thymusatlastools/blob/master/R/exploratory_pipeline.Rmd
