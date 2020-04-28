@@ -41,7 +41,7 @@ Some notes describing interesting tools that raised our attention and could be i
   - GitHub: https://github.com/rdong08/GiniClust3
   - Docs: https://giniclust3.readthedocs.io/en/latest/tutorials/
 
-# Quality Controls
+# Quality Controls/Filtering
 
 ## Papers
 
@@ -49,6 +49,9 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] SoupX
   - GitHub: https://github.com/constantAmateur/SoupX
   - bioRXiv: https://www.biorxiv.org/content/10.1101/303727v2
+- [ ] DecontX
+  - GitHub: https://github.com/campbio/celda
+  - Paper: https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1950-6
 
 # Mapping & Counting
 
