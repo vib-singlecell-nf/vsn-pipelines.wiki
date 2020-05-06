@@ -20,6 +20,8 @@ Some notes describing interesting tools that raised our attention and could be i
     - Ranked as the best performer in the paper
 - [ ] Garnett
   - Docs: https://cole-trapnell-lab.github.io/garnett/docs/
+- [ ] CellTypeScan
+  - Docs: https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/develop/CellTypeScan.md
 
 # Batch Effect Correction
 
