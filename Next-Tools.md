@@ -31,6 +31,9 @@ Some notes describing interesting tools that raised our attention and could be i
   - Paper: https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5
 - [ ] Seurat CCA (v2)
 - [ ] Seurat Anchors (v3)
+- [ ] Scanorama:
+  - GitHub: https://github.com/brianhie/scanorama
+  - Paper: https://www.nature.com/articles/s41587-019-0113-3
 
 # Clustering
 
