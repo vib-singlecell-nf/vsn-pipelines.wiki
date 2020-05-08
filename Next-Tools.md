@@ -45,6 +45,12 @@ Some notes describing interesting tools that raised our attention and could be i
   - bioRXiv: https://www.biorxiv.org/content/10.1101/788554v1
   - GitHub: https://github.com/rdong08/GiniClust3
   - Docs: https://giniclust3.readthedocs.io/en/latest/tutorials/
+- [ ] hicat
+  - Paper: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4985242/
+  - GitHub: https://github.com/AllenInstitute/scrattch.hicat
+  - Docs:
+    - https://taxonomy.shinyapps.io/scrattch_tutorial/
+    - http://htmlpreview.github.io/?https://github.com/AllenInstitute/scrattch.hicat/blob/master/vignettes/scrattch.hicat_release.html
 
 # Quality Controls/Filtering
 
