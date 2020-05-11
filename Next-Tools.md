@@ -25,6 +25,9 @@ Some notes describing interesting tools that raised our attention and could be i
 
 # Batch Effect Correction
 
+## Tutorials
+- https://nbisweden.github.io/workshop-scRNAseq/labs/compiled/scanpy/scanpy_03_integration.html
+
 ## Tools
 - [ ] Liger
   - GitHub: https://github.com/MacoskoLab/liger
