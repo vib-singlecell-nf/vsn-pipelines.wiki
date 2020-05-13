@@ -86,6 +86,9 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] pipeComp
   - GitHub: https://github.com/plger/pipeComp
   - Paper: https://www.biorxiv.org/content/10.1101/2020.02.02.930578v2.full.pdf
+- [ ] geosketch
+  - GitHub: https://github.com/brianhie/geosketch
+  - Paper: https://www.cell.com/cell-systems/fulltext/S2405-4712(19)30152-8
 
 ## Scripts
 - [ ] https://github.com/maehrlab/thymusatlastools/blob/master/R/exploratory_pipeline.Rmd
