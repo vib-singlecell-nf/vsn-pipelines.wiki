@@ -59,7 +59,7 @@ Some notes describing interesting tools that raised our attention and could be i
 
 ## Tools
 
-- [ ] genesorteR
+- [ ] genesorteR - Feature Ranking for Single Cell Data
   - Paper: https://www.biorxiv.org/content/10.1101/676379v2.full
   - GitHub: https://github.com/mahmoudibrahim/genesorteR
 
