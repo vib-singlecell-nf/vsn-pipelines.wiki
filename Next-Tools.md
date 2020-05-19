@@ -55,6 +55,14 @@ Some notes describing interesting tools that raised our attention and could be i
     - https://taxonomy.shinyapps.io/scrattch_tutorial/
     - http://htmlpreview.github.io/?https://github.com/AllenInstitute/scrattch.hicat/blob/master/vignettes/scrattch.hicat_release.html
 
+# Differential expression
+
+## Tools
+
+- [ ] genesorteR
+  - Paper: https://www.biorxiv.org/content/10.1101/676379v2.full
+  - GitHub: https://github.com/mahmoudibrahim/genesorteR
+
 # Quality Controls/Filtering
 
 ## Papers
