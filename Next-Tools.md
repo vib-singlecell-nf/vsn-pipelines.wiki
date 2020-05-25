@@ -54,6 +54,9 @@ Some notes describing interesting tools that raised our attention and could be i
   - Docs:
     - https://taxonomy.shinyapps.io/scrattch_tutorial/
     - http://htmlpreview.github.io/?https://github.com/AllenInstitute/scrattch.hicat/blob/master/vignettes/scrattch.hicat_release.html
+- [ ] scNSBM - An interface for Nested Stochastic Block Model for single cell analysis
+  - Paper: Coming...
+  - GitHub: https://github.com/dawe/scNSBM
 
 # Differential expression
 
