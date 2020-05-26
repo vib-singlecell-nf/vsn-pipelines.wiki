@@ -23,7 +23,10 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] CellTypeScan
   - Docs: https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/develop/CellTypeScan.md
 
-# Batch Effect Correction
+# Batch Effect Correction/Data Integration
+
+## Papers
+- [ ] https://www.biorxiv.org/content/10.1101/2020.05.22.111161v1
 
 ## Tutorials
 - https://nbisweden.github.io/workshop-scRNAseq/labs/compiled/scanpy/scanpy_03_integration.html
