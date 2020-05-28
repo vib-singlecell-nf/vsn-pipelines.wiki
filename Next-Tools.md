@@ -40,6 +40,9 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] Scanorama:
   - GitHub: https://github.com/brianhie/scanorama
   - Paper: https://www.nature.com/articles/s41587-019-0113-3
+- [ ] BatchBench - Nextflow workflow for running the following scRNA-Seq data batch effect correction methods
+  - GitHub: https://github.com/cellgeni/batchbench
+  - Paper: https://www.biorxiv.org/content/10.1101/2020.05.22.111211v2.full.pdf
 
 # Clustering
 
