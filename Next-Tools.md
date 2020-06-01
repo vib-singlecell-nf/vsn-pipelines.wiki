@@ -22,7 +22,7 @@ Some notes describing interesting tools that raised our attention and could be i
   - Docs: https://cole-trapnell-lab.github.io/garnett/docs/
 - [ ] CellTypeScan
   - Docs: https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/develop/CellTypeScan.md
-- CellMeSH: Probabilistic Cell-Type Identification Using Indexed Literature.
+- [ ] CellMeSH: Probabilistic Cell-Type Identification Using Indexed Literature.
   - GitHub: https://github.com/shunfumao/cellmesh
   - Paper: https://www.biorxiv.org/content/10.1101/2020.05.29.124743v1
 
