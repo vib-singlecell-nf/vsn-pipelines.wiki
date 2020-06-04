@@ -86,6 +86,10 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] DecontX
   - GitHub: https://github.com/campbio/celda
   - Paper: https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1950-6
+- [ ] PhantomPurgeR
+  - Description: R package for the optimal purging of phantom molecules by the robust estimation of the sample index hopping rate in multiplexed droplet-based single-cell RNA-seq data
+  - GitHub: https://github.com/csglab/PhantomPurgeR
+  - Paper: https://www.biorxiv.org/content/10.1101/617225v5
 
 # Mapping & Counting
 
