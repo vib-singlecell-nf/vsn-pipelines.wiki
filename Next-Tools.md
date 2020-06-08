@@ -99,6 +99,14 @@ Some notes describing interesting tools that raised our attention and could be i
   - GitHub: https://github.com/sdparekh/zUMIs
   - Paper: https://doi.org/10.1093/gigascience/giy059
 
+# Enrichment
+
+## Tools
+
+- [ ] iDEA
+  - Paper: https://www.nature.com/articles/s41467-020-15298-6
+  - GitHub: https://github.com/xzhoulab/iDEA
+
 # Conversion
 
 ## Tools
