@@ -91,6 +91,10 @@ Some notes describing interesting tools that raised our attention and could be i
   - Paper: https://www.nature.com/articles/s41467-020-16522-z
   - GitHub: https://github.com/csglab/PhantomPurgeR
   - bioRXiv: https://www.biorxiv.org/content/10.1101/617225v5
+- [ ] ROGUE
+  - Description: Ratio of Global Unshifted Entropy
+  - Paper: https://github.com/PaulingLiu/ROGUE
+  - GitHub: https://www.nature.com/articles/s41467-020-16904-3
 
 # Mapping & Counting
 
