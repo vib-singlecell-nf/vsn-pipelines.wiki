@@ -80,6 +80,9 @@ Some notes describing interesting tools that raised our attention and could be i
 ## Papers
 
 ## Tools
+- [ ] CellBender remove-background
+  - Description: software package for eliminating technical artifacts from high-throughput single-cell RNA sequencing (scRNA-seq) data.
+  - GitHub: https://github.com/broadinstitute/CellBender
 - [ ] SoupX
   - GitHub: https://github.com/constantAmateur/SoupX
   - bioRXiv: https://www.biorxiv.org/content/10.1101/303727v2
