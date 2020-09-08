@@ -123,6 +123,8 @@ Some notes describing interesting tools that raised our attention and could be i
 ## Tools
 - [ ] sceasy
   - GitHub: https://github.com/cellgeni/sceasy
+- [ ] Zellkonverter
+  - GitHub: https://github.com/theislab/zellkonverter
 
 # Miscellaneous
 
