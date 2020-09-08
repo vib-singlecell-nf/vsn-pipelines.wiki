@@ -98,6 +98,10 @@ Some notes describing interesting tools that raised our attention and could be i
   - Description: Ratio of Global Unshifted Entropy
   - Paper: https://github.com/PaulingLiu/ROGUE
   - GitHub: https://www.nature.com/articles/s41467-020-16904-3
+- [x] Scrublet
+  - Description: Single-Cell Remover of Doublets
+  - Paper: https://www.sciencedirect.com/science/article/pii/S2405471218304745
+  - GitHub: https://github.com/swolock/scrublet, https://github.com/AllonKleinLab/scrublet
 
 # Mapping & Counting
 
