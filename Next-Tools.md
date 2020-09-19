@@ -103,6 +103,7 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] scds - single cell doublet scoring
   - Description: In-silico doublet annotation for single cell RNA sequencing data
   - GitHub: https://github.com/kostkalab/scds
+  - Paper: https://academic.oup.com/bioinformatics/article/36/4/1150/5566507
 - [ ] scDblFinder
   - GitHub: https://github.com/plger/scDblFinder
 - [ ] DoubletDecon
