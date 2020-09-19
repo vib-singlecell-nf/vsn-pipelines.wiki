@@ -50,6 +50,8 @@ Some notes describing interesting tools that raised our attention and could be i
 # Clustering
 
 ## Tools
+- [ ] SCAAF
+  - GitHub: https://github.com/SCCAF/sccaf
 - [ ] TooManyCells
   - Paper: https://www.nature.com/articles/s41592-020-0748-5
   - GitHub: https://github.com/GregorySchwartz/too-many-cells
