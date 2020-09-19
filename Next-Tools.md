@@ -100,6 +100,19 @@ Some notes describing interesting tools that raised our attention and could be i
   - Description: Ratio of Global Unshifted Entropy
   - Paper: https://github.com/PaulingLiu/ROGUE
   - GitHub: https://www.nature.com/articles/s41467-020-16904-3
+- [ ] scds - single cell doublet scoring
+  - Description: In-silico doublet annotation for single cell RNA sequencing data
+  - GitHub: https://github.com/kostkalab/scds
+- [ ] scDblFinder
+  - GitHub: https://github.com/plger/scDblFinder
+- [ ] DoubletDecon
+  - Description: Deconvoluting doublets from single-cell RNA-sequencing data
+  - GitHub: https://github.com/EDePasquale/DoubletDecon
+- [ ] DoubletFinder
+  - GitHub: https://github.com/chris-mcginnis-ucsf/DoubletFinder
+- [ ] Solo
+  - Description: Doublet detection via semi-supervised deep learning
+  - GitHub: https://github.com/calico/solo
 - [x] Scrublet
   - Description: Single-Cell Remover of Doublets
   - Paper: https://www.sciencedirect.com/science/article/pii/S2405471218304745
