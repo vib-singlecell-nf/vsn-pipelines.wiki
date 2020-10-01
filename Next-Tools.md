@@ -134,6 +134,13 @@ Some notes describing interesting tools that raised our attention and could be i
   - Paper: https://www.nature.com/articles/s41467-020-15298-6
   - GitHub: https://github.com/xzhoulab/iDEA
 
+# Trajectory Inference
+
+## Tools
+- [ ] VeTra: a new trajectory inference tool based on RNA velocity
+  - Paper: https://www.biorxiv.org/content/10.1101/2020.09.01.277095v1
+  - GitHub: https://github.com/wgzgithub/VeTra
+
 # Conversion
 
 ## Tools
