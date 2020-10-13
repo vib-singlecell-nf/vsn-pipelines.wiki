@@ -138,6 +138,10 @@ Some notes describing interesting tools that raised our attention and could be i
 # Feature Prioritization
 
 ## Tools
+
+- [ ] SPECS
+  - Description: Python script to for a non-parametric specificity score that is compatible with unequal sample group sizes
+  - GitHub: https://github.com/celineeveraert/SPECS
 - [ ] scRFE
   - Description: Single-cell identity definition using random forests and recursive feature elimination. scRFE is a Python package that uses a one versus all random forest classifier with recursive feature elimination to identify the set of genes necessary and sufficient to describe the different features of your single-cell RNA sequencing data.
   - GitHub: https://github.com/czbiohub/scRFE
