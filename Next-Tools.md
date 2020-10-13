@@ -135,6 +135,14 @@ Some notes describing interesting tools that raised our attention and could be i
   - Paper: https://www.nature.com/articles/s41467-020-15298-6
   - GitHub: https://github.com/xzhoulab/iDEA
 
+# Feature Prioritization
+
+## Tools
+- [ ] scRFE
+  - Description: Single-cell identity definition using random forests and recursive feature elimination. scRFE is a Python package that uses a one versus all random forest classifier with recursive feature elimination to identify the set of genes necessary and sufficient to describe the different features of your single-cell RNA sequencing data.
+  - GitHub: https://github.com/czbiohub/scRFE
+  - Docs: https://scrfe.readthedocs.io/en/latest/index.html
+
 # Trajectory Inference
 
 ## Tools
