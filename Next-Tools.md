@@ -56,6 +56,7 @@ Some notes describing interesting tools that raised our attention and could be i
   - Paper: https://www.nature.com/articles/s41592-020-0748-5
   - GitHub: https://github.com/GregorySchwartz/too-many-cells
 - [ ] GiniClust3
+  - Description: a fast and memory-efficient tool for rare cell type identification
   - bioRXiv: https://www.biorxiv.org/content/10.1101/788554v1
   - GitHub: https://github.com/rdong08/GiniClust3
   - Docs: https://giniclust3.readthedocs.io/en/latest/tutorials/
