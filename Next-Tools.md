@@ -83,6 +83,11 @@ Some notes describing interesting tools that raised our attention and could be i
 ## Papers
 
 ## Tools
+- [ ] dropkick
+  - Description: Automated cell filtering for single-cell RNA sequencing data
+  - Paper: https://www.biorxiv.org/content/10.1101/2020.10.08.332288v1?rss=1
+  - GitHub: https://github.com/KenLauLab/dropkick
+  - Docs: https://github.com/KenLauLab/dropkick/blob/master/dropkick_tutorial.ipynb
 - [ ] CellBender remove-background
   - Description: software package for eliminating technical artifacts from high-throughput single-cell RNA sequencing (scRNA-seq) data.
   - GitHub: https://github.com/broadinstitute/CellBender
