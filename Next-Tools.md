@@ -176,6 +176,9 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] geosketch
   - GitHub: https://github.com/brianhie/geosketch
   - Paper: https://www.cell.com/cell-systems/fulltext/S2405-4712(19)30152-8
+- [ ] opt-tSNE
+  - GitHub: https://github.com/omiq-ai/Multicore-opt-SNE
+  - Paper: https://www.nature.com/articles/s41467-019-13055-y
 
 ## Scripts
 - [ ] https://github.com/maehrlab/thymusatlastools/blob/master/R/exploratory_pipeline.Rmd
