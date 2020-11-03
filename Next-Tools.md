@@ -35,6 +35,9 @@ Some notes describing interesting tools that raised our attention and could be i
 - https://nbisweden.github.io/workshop-scRNAseq/labs/compiled/scanpy/scanpy_03_integration.html
 
 ## Tools
+- [ ] DESC
+  - GitHub: https://github.com/eleozzr/desc
+  - Paper: https://www.nature.com/articles/s41467-020-15851-3
 - [ ] Liger
   - GitHub: https://github.com/MacoskoLab/liger
   - Paper: https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5
