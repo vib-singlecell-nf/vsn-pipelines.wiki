@@ -73,6 +73,15 @@ Some notes describing interesting tools that raised our attention and could be i
   - Paper: Coming...
   - GitHub: https://github.com/dawe/scNSBM
 
+# Visualization
+
+## Tools
+
+- [ ] densvis
+  - Description: Density-preserving data visualization tools den-SNE and densMAP
+  - Paper: https://www.nature.com/articles/s41587-020-00801-7
+  - GitHub: https://github.com/hhcho/densvis
+
 # Differential expression
 
 ## Tools
