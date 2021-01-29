@@ -38,6 +38,7 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] DESC
   - GitHub: https://github.com/eleozzr/desc
   - Paper: https://www.nature.com/articles/s41467-020-15851-3
+  - Notes: better than Harmony ? => to implement ?!
 - [ ] Liger
   - GitHub: https://github.com/MacoskoLab/liger
   - Paper: https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5
