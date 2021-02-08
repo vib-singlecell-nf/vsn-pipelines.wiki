@@ -90,6 +90,9 @@ Some notes describing interesting tools that raised our attention and could be i
 - [ ] genesorteR - Feature Ranking for Single Cell Data
   - Paper: https://www.biorxiv.org/content/10.1101/676379v2.full
   - GitHub: https://github.com/mahmoudibrahim/genesorteR
+- [ ] muscat
+  - GitHub: https://github.com/HelenaLC/muscat
+  - Paper: https://www.nature.com/articles/s41467-020-19894-4
 
 # Quality Controls/Filtering
 
