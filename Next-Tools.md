@@ -78,6 +78,11 @@ Some notes describing interesting tools that raised our attention and could be i
 
 ## Tools
 
+- [ ] openTSNE
+  - Description: openTSNE is a modular Python implementation of t-Distributed Stochasitc Neighbor Embedding (t-SNE) [1], a popular dimensionality-reduction algorithm for visualizing high-dimensional data sets. openTSNE incorporates the latest improvements to the t-SNE algorithm, including the ability to add new data points to existing embeddings [2], massive speed improvements [3] [4], enabling t-SNE to scale to millions of data points and various tricks to improve global alignment of the resulting visualizations.
+  - GitHub: https://github.com/pavlin-policar/openTSNE
+  - Notes:
+    - Possible to change the initialization
 - [ ] densvis
   - Description: Density-preserving data visualization tools den-SNE and densMAP
   - Paper: https://www.nature.com/articles/s41587-020-00801-7
