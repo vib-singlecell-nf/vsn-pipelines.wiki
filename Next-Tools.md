@@ -88,6 +88,12 @@ Some notes describing interesting tools that raised our attention and could be i
   - Paper: https://www.nature.com/articles/s41587-020-00801-7
   - GitHub: https://github.com/hhcho/densvis
 
+## Misc
+
+- https://jlmelville.github.io/smallvis/init.html
+- https://github.com/dkobak/tsne-umap-init/blob/master/tsne-umap-circle.ipynb
+- https://github.com/linqiaozhi/DR_benchmark_initialization
+
 # Differential expression
 
 ## Tools
